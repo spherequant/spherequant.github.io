@@ -800,3 +800,7 @@ $mono-size: 15.5px; // monospace runs wide, so it sits a step below body to look
 .wrapper :is(code, .timeline .when, .skills li, .stats dt, .hub-stats dt, .tag) { font-size: $mono-size !important; }
 .wrapper :is(h1, h2, h3, h4) { zoom: 0.84; font-weight: 400 !important; }
 .wrapper :is(.eyebrow, .section-label, .layer-tag, .skill-num):is(*, p) { zoom: 1.28; }
+
+/* Hemisphere mark beside the wordmark */
+.header .wordmark { display: inline-flex; align-items: center; }
+.wordmark .mark { width: 1.15em; height: 1.15em; flex: none; margin-right: 0.45em; }

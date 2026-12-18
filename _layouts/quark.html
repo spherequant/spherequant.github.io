@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | SphereQuant</title>
+<meta name="description" content="{{ page.description }}">
+<script>try{if(localStorage.getItem('quark-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="canonical" href="https://spherequant.github.io{{ page.url }}">
+<meta property="og:title" content="{{ page.title }} | SphereQuant">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="/assets/css/quark.css" rel="stylesheet">
+</head>
+<body>
+<header><div class="w">
+ <a class="logo" href="/"><svg class="mark" viewBox="1.6 1.6 28.8 28.8" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="M 16 3 A 5 13 0 0 0 16 29 A 13 13 0 0 1 16 3 Z" fill="currentColor" transform="rotate(135 16 16)"/></svg>SPHEREQUANT</a>
+ <nav id="nav" aria-label="Main"><a href="/#kit"{% if page.url == "/#kit" %} aria-current="page"{% endif %}>The kit</a><a href="/curriculum/"{% if page.url == "/curriculum/" %} aria-current="page"{% endif %}>Curriculum</a><a href="/pricing/"{% if page.url == "/pricing/" %} aria-current="page"{% endif %}>Price</a><a href="/faq/"{% if page.url == "/faq/" %} aria-current="page"{% endif %}>Questions</a><a href="/consulting/"{% if page.url == "/consulting/" %} aria-current="page"{% endif %}>Consulting</a><a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a><a href="/contact/"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a></nav>
+ <button id="theme" type="button" aria-label="Switch between dark and light"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v2M10 16.2v2M1.8 10h2M16.2 10h2M4.2 4.2l1.4 1.4M14.4 14.4l1.4 1.4M4.2 15.8l1.4-1.4M14.4 5.6l1.4-1.4" stroke-linecap="round"/></svg></button>
+ <a class="btn" href="https://forms.gle/Gj73Ys6A6PNFjpWw6" target="_blank" rel="noopener">Apply</a>
+ <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main>
+{{ content }}
+</main>
+<footer><div class="w"><div class="g">
+ <div><p>SphereQuant<br>© 2026 Hemisphere Research Capital</p>
+ <p><a class="txt" style="font-size:inherit" href="/curriculum/">Curriculum</a><br><a class="txt" style="font-size:inherit" href="/pricing/">Pricing</a><br><a class="txt" style="font-size:inherit" href="/faq/">Questions</a><br><a class="txt" style="font-size:inherit" href="/consulting/">Consulting</a><br><a class="txt" style="font-size:inherit" href="/about/">About</a><br><a class="txt" style="font-size:inherit" href="/contact/">Contact</a></p></div>
+ <div><p>SphereQuant and Hemisphere Research Capital are not registered with SEBI in any capacity, including as an investment adviser or research analyst. QUARK is an educational programme and a research tool. We don’t give investment advice or recommend securities.</p></div>
+</div></div></footer>
+<script>
+const $=s=>document.querySelector(s),nv=$('#nav'),mb=$('#menu'),mo=o=>{nv.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
+mb.onclick=()=>mo(!nv.classList.contains('open'));
+nv.onclick=e=>e.target.closest('a')&&mo(false);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nv.classList.contains('open')){mo(false);mb.focus()}});
+$('#theme').onclick=()=>{const d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('quark-theme',n)}catch(e){}};
+</script>
+</body>
+</html>
