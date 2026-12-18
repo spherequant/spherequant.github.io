@@ -36,7 +36,7 @@ description: "One plan, everything included: ₹50,000 + GST for QUARK Cohort 2.
 
 ### Teaching and support
 
-- Four weekly live weekend sessions, plus pre-work and catch-up clinics
+- A live session every weekend, plus a pre-work clinic
 - Recorded lessons for every week
 - Office hours and setup clinics
 - Small-group peer reviews and a live demo day
@@ -52,7 +52,7 @@ description: "One plan, everything included: ₹50,000 + GST for QUARK Cohort 2.
 ## What you'll need
 
 - **Market experience:** you trade or invest actively and understand drawdowns and risk.
-- **A capable computer:** at least 500 GB of free SSD space for the intraday data. If you have less, you can start with a smaller intraday set (for example, index futures and options only).
+- **A capable computer:** at least 300 GB of free SSD space, which includes room for the intraday data. If you have less, you can start with a smaller intraday set (for example, index futures and options only).
 - **About 6–8 hours a week**, including the live weekend session.
 
 No coding background needed. See the [FAQ](/faq/) for details.

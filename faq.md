@@ -87,7 +87,7 @@ description: "Frequently asked questions about QUARK, the Quant AI Research Kit.
     <details class="faq-item">
       <summary>What computer do I need?</summary>
       <div class="faq-answer">
-        <p>A reasonably modern laptop or desktop (Windows, Mac or Linux) with at least 500 GB of free SSD space for the intraday data.</p>
+        <p>A reasonably modern laptop or desktop (Windows, Mac or Linux) with at least 300 GB of free SSD space, which includes room for the intraday data.</p>
         <p>Short on space? Start with a smaller intraday set, such as index futures and options only, and add more later. The daily database itself is small.</p>
       </div>
     </details>
@@ -104,7 +104,7 @@ description: "Frequently asked questions about QUARK, the Quant AI Research Kit.
     <details class="faq-item">
       <summary>When is it, and how much time does it take?</summary>
       <div class="faq-answer">
-        <p>Cohort 2 runs from 14 February to 30 March 2027, with pre-work before that. Expect about 6–8 hours a week, including a live session each weekend. There is also a lighter, self-paced capstone window.</p>
+        <p>Cohort 2 runs from 14 February to 30 March 2027, with pre-work before that. Expect about 6–8 hours a week, including a live session each weekend. Demo day is Saturday 20 March.</p>
       </div>
     </details>
 

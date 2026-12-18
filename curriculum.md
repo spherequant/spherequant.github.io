@@ -24,7 +24,7 @@ Each week has one recorded lesson (under 90 minutes), one live weekend session, 
 
 ---
 
-## Week 1 · From 14 February — Set up your desk
+## Week 1 · 14–20 February — Set up your desk
 
 **Goal:** a working research desk that updates itself.
 
@@ -39,7 +39,7 @@ Each week has one recorded lesson (under 90 minutes), one live weekend session, 
 
 ---
 
-## Week 2 — Test your hunches
+## Week 2 · 21–27 February — Test your hunches
 
 **Goal:** turn something you believe about the market into a tested result.
 
@@ -52,43 +52,46 @@ Each week has one recorded lesson (under 90 minutes), one live weekend session, 
 
 ---
 
-## Week 3 — Strategies, portfolios and intraday
+## Week 3 · 28 February – 6 March — Try to break it
 
-**Goal:** go from a single result to something you could actually trade and monitor.
+**Goal:** find out which of your ideas survive.
 
 - Backtesting with realistic Indian costs: STT, exchange fees, slippage.
 - Walk-forward and out-of-sample testing.
+
+**Ship:** one backtest with an out-of-sample report.
+
+---
+
+## Week 4 · 7–13 March — Portfolios and intraday
+
+**Goal:** go from a single result to something you can size and monitor.
+
 - Combining strategies, position sizing, drawdowns and risk.
 - Intraday studies: opening range, time-of-day patterns, expiry-day behaviour.
 - Turning a study into a live dashboard with `/add-dashboard`.
 
-**Ship:** one backtest with an out-of-sample report and a risk view — or one intraday study — plus its dashboard.
+**Ship:** a portfolio with a risk view, or one intraday study, plus its dashboard.
 
 ---
 
-## Capstone window
-
-**Capstone at your own pace.** Pick your capstone question and work on it. Office hours on request.
-
-*Optional catch-up clinic.*
-
----
-
-## Week 4 — Capstone and demo day
+## Week 5 · 14–20 March — Capstone and demo day
 
 **Goal:** one complete piece of research you'd stand behind.
 
 - Finish an end-to-end study of your choice.
 - Peer review in small groups, using a fixed checklist.
-- **Demo day:** a 10-minute presentation from your own dashboards, reviewed live.
+- **Demo day, Saturday 20 March:** a 10-minute presentation from your own dashboards, reviewed live.
 
 **Ship:** a research report your analyst can regenerate from scratch.
 
 ---
 
-## Wrap-up · By 30 March
+## Final stretch · 21–30 March
 
-Final written reviews, feedback, and onboarding into the alumni community.
+**Answer the hard questions.** Rework your study with what demo day turned up and run it again. You get a written review from us, then join the alumni community.
+
+**Ship:** your final report.
 
 ---
 
