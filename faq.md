@@ -80,7 +80,7 @@ description: "Frequently asked questions about QUARK, the Quant AI Research Kit.
     <details class="faq-item">
       <summary>How do I get the data?</summary>
       <div class="faq-answer">
-        <p>Through Google Drive, split into packs by instrument and year. Packs are released from 20 November so you can download before the cohort starts. We recommend <code>rclone</code>, which resumes interrupted downloads and verifies files.</p>
+        <p>Through Google Drive, split into packs by instrument and year. Packs are released before day one so you can download before the cohort starts. We recommend <code>rclone</code>, which resumes interrupted downloads and verifies files.</p>
       </div>
     </details>
 
@@ -104,7 +104,7 @@ description: "Frequently asked questions about QUARK, the Quant AI Research Kit.
     <details class="faq-item">
       <summary>When is it, and how much time does it take?</summary>
       <div class="faq-answer">
-        <p>Cohort 2 runs from 1 December 2026 to 15 January 2027, with pre-work from 20 November. Expect about 6–8 hours a week, including a live session each Saturday. The Christmas–New Year period is a light, self-paced capstone window.</p>
+        <p>Cohort 2 runs from 14 February to 30 March 2027, with pre-work before that. Expect about 6–8 hours a week, including a live session each weekend. There is also a lighter, self-paced capstone window.</p>
       </div>
     </details>
 

@@ -2,29 +2,29 @@
 layout: page
 title: QUARK Curriculum
 permalink: /curriculum/
-description: "Week-by-week curriculum for QUARK Cohort 2, 1 December 2026 – 15 January 2027."
+description: "Week-by-week curriculum for QUARK Cohort 2, 14 February – 30 March 2027."
 ---
 
 <div class="curriculum-content" markdown="1">
 
-**Cohort 2 runs from 1 December 2026 to 15 January 2027.** Week 1 sets up your research desk. From week 2 you use it.
+**Cohort 2 runs from 14 February to 30 March 2027.** Week 1 sets up your research desk. From week 2 you use it.
 
-Each week has one recorded lesson (under 90 minutes), one live Saturday session, office hours, and one thing you ship.
+Each week has one recorded lesson (under 90 minutes), one live weekend session, office hours, and one thing you ship.
 
 ---
 
-## Pre-work · 20–30 November
+## Pre-work · Before 14 February
 
 **Get ready before day one.**
 
 - Check your computer meets the requirements (see [FAQ](/faq/)).
 - Install the tools: database, Python, Git, and the AI analyst (OpenCode).
-- Start downloading the intraday data packs from Google Drive. They're released from 20 November.
-- Optional setup clinic: Saturday 28 November.
+- Start downloading the intraday data packs from Google Drive. They're released before the cohort starts.
+- Optional setup clinic before day one.
 
 ---
 
-## Week 1 · 1–6 December — Set up your desk
+## Week 1 · From 14 February — Set up your desk
 
 **Goal:** a working research desk that updates itself.
 
@@ -37,11 +37,9 @@ Each week has one recorded lesson (under 90 minutes), one live Saturday session,
 
 **Done when:** the setup checklist passes, the daily update runs on its own, the starter dashboards load, and your analyst correctly answers five starter questions.
 
-*Live session: Saturday 5 December.*
-
 ---
 
-## Week 2 · 7–13 December — Test your hunches
+## Week 2 — Test your hunches
 
 **Goal:** turn something you believe about the market into a tested result.
 
@@ -52,11 +50,9 @@ Each week has one recorded lesson (under 90 minutes), one live Saturday session,
 
 **Ship:** one idea from your own trading, tested properly, with a written verdict: keep, kill, or needs more data.
 
-*Live session: Saturday 12 December.*
-
 ---
 
-## Week 3 · 14–20 December — Strategies, portfolios and intraday
+## Week 3 — Strategies, portfolios and intraday
 
 **Goal:** go from a single result to something you could actually trade and monitor.
 
@@ -68,31 +64,29 @@ Each week has one recorded lesson (under 90 minutes), one live Saturday session,
 
 **Ship:** one backtest with an out-of-sample report and a risk view — or one intraday study — plus its dashboard.
 
-*Live session: Saturday 19 December.*
-
 ---
 
-## Holiday window · 21 December – 3 January
+## Capstone window
 
 **Capstone at your own pace.** Pick your capstone question and work on it. Office hours on request.
 
-*Optional catch-up clinic: Saturday 2 January.*
+*Optional catch-up clinic.*
 
 ---
 
-## Week 4 · 4–10 January — Capstone and demo day
+## Week 4 — Capstone and demo day
 
 **Goal:** one complete piece of research you'd stand behind.
 
 - Finish an end-to-end study of your choice.
 - Peer review in small groups, using a fixed checklist.
-- **Demo day, Saturday 9 January:** a 10-minute presentation from your own dashboards, reviewed live.
+- **Demo day:** a 10-minute presentation from your own dashboards, reviewed live.
 
 **Ship:** a research report your analyst can regenerate from scratch.
 
 ---
 
-## Wrap-up · 11–15 January
+## Wrap-up · By 30 March
 
 Final written reviews, feedback, and onboarding into the alumni community.
 

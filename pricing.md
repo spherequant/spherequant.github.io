@@ -9,7 +9,7 @@ description: "One plan, everything included: ₹50,000 + GST for QUARK Cohort 2.
 
 <div class="price-box">
   <p class="price">₹50,000 <span>+ GST</span></p>
-  <p class="price-sub">One plan. Everything included. Cohort 2: 1 December 2026 – 15 January 2027.</p>
+  <p class="price-sub">One plan. Everything included. Cohort 2: 14 February – 30 March 2027.</p>
   <a href="https://forms.gle/Gj73Ys6A6PNFjpWw6" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Apply for Cohort 2 →</a>
 </div>
 
@@ -36,7 +36,7 @@ description: "One plan, everything included: ₹50,000 + GST for QUARK Cohort 2.
 
 ### Teaching and support
 
-- Four weekly live sessions (Saturdays), plus pre-work and holiday clinics
+- Four weekly live weekend sessions, plus pre-work and catch-up clinics
 - Recorded lessons for every week
 - Office hours and setup clinics
 - Small-group peer reviews and a live demo day
@@ -53,7 +53,7 @@ description: "One plan, everything included: ₹50,000 + GST for QUARK Cohort 2.
 
 - **Market experience:** you trade or invest actively and understand drawdowns and risk.
 - **A capable computer:** at least 500 GB of free SSD space for the intraday data. If you have less, you can start with a smaller intraday set (for example, index futures and options only).
-- **About 6–8 hours a week**, including the Saturday live session.
+- **About 6–8 hours a week**, including the live weekend session.
 
 No coding background needed. See the [FAQ](/faq/) for details.
 
