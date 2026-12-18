@@ -1,333 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="utf-8">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap">
-  <title>QUARK Curriculum</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" type="image/png" href="/images/favicon-32x32.svg">
-  <!-- Google Fonts CDN -->
-  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
-  <!-- Self host font -->
-  <!-- <link rel="preload" href="/assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin> -->
-  <link rel="preload" href="/assets/fonts/Bergoom-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="/assets/css/style.css" rel="stylesheet">
-  
-  <meta name="description" content="Week-by-week curriculum for QUARK Cohort 2, 14 February – 30 March 2027." />
-  <meta property="og:title" content="QUARK Curriculum"/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:url" content=""/>
-  
-  <meta property="og:description" content="Week-by-week curriculum for QUARK Cohort 2, 14 February – 30 March 2027."/>
-  <meta name="twitter:card" content="summary"/>
-  <meta name="twitter:site" content=""/>
-  <meta name="twitter:creator" content=""/>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curriculum | SphereQuant</title>
+<meta name="description" content="Six weeks from hunch to proof. QUARK Cohort 2 runs from 14 February to 30 March 2027.">
+<script>try{if(localStorage.getItem('quark-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="canonical" href="https://spherequant.github.io/curriculum/">
+<meta property="og:title" content="Curriculum | SphereQuant">
+<meta property="og:description" content="Six weeks from hunch to proof. QUARK Cohort 2 runs from 14 February to 30 March 2027.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="/assets/css/quark.css" rel="stylesheet">
 </head>
+<body>
+<header><div class="w">
+ <a class="logo" href="/"><svg class="mark" viewBox="1.6 1.6 28.8 28.8" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="M 16 3 A 5 13 0 0 0 16 29 A 13 13 0 0 1 16 3 Z" fill="currentColor" transform="rotate(135 16 16)"/></svg>SPHEREQUANT</a>
+ <nav id="nav" aria-label="Main"><a href="/#kit">The kit</a><a href="/curriculum/" aria-current="page">Curriculum</a><a href="/pricing/">Price</a><a href="/faq/">Questions</a><a href="/consulting/">Consulting</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+ <button id="theme" type="button" aria-label="Switch between dark and light"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v2M10 16.2v2M1.8 10h2M16.2 10h2M4.2 4.2l1.4 1.4M14.4 14.4l1.4 1.4M4.2 15.8l1.4-1.4M14.4 5.6l1.4-1.4" stroke-linecap="round"/></svg></button>
+ <a class="btn" href="https://forms.gle/Gj73Ys6A6PNFjpWw6" target="_blank" rel="noopener">Apply</a>
+ <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main>
+<section class="top"><div class="w g"><h1>Six weeks from hunch to proof.</h1><p class="lede">Recorded lessons you watch when you like, one live session every weekend, and a WhatsApp group for the moment you get stuck. Everyone follows the same path, whether or not they code. Cohort 2 runs from 14 February to 30 March 2027.</p><nav class="cal" aria-label="Weeks"><a href="#w1"><span class="mono">14–20 Feb</span>The data</a><a href="#w2"><span class="mono">21–27 Feb</span>Your first study</a><a href="#w3"><span class="mono">28 Feb–6 Mar</span>Honest testing</a><a href="#w4"><span class="mono">7–13 Mar</span>Portfolio and risk</a><a href="#w5" class=demo><span class="mono">14–20 Mar</span>Demo day</a><a href="#w6"><span class="mono">21–30 Mar</span>Rework</a></nav></div></section>
+<section class="week two"><div class="w"><div class="g"><div class="l"><span class="mono">Before 14 February</span><h2>Install the desk</h2></div><div class="r"><p>The setup skill walks you through it. It takes about an hour of your time, then the data loads in the background.</p><ul class="list"><li>Install Python, Postgres and Git</li><li>Load the database and the intraday archive</li><li>Switch on the evening update</li><li>Meet your analyst</li></ul><p class="mono cmds">/quark-setup</p><p class="ship">You start week one with a desk that works.</p></div></div></div></section>
+<section class="week two" id="w1"><div class="w"><div class="g"><div class="l"><span class="mono">Week 1, 14 to 20 February</span><h2>Question the data</h2></div><div class="r"><p>Every study you’ll ever run is only as good as the data under it, so that comes first. You learn how the exchange’s raw files become clean prices and then factors, and how to tell when a number is wrong.</p><ul class="list"><li>The three layers: raw, derived and factors</li><li>Point in time: using only what was known that day</li><li>Survivorship bias, and why it flatters almost every backtest</li><li>Reading the status light, the scanners and the charts</li></ul><p class='mono cmds'><span>/ask-data</span> <span>/data-check</span></p><p class="ship">You leave able to ask anything and check the answer.</p></div></div></div></section>
+<section class="week two" id="w2"><div class="w"><div class="g"><div class="l"><span class="mono">Week 2, 21 to 27 February</span><h2>Test something you believe</h2></div><div class="r"><p>Take one idea from your own trading and carry it all the way through: write it down, decide what would prove it wrong, test it, and write the verdict.</p><ul class="list"><li>Turning a hunch into a sentence that can fail</li><li>Event studies: what happens in the days around something</li><li>Backtests that fill on the next open and pay real Indian costs</li><li>Worked study: the same momentum book, with and without the dead companies</li></ul><p class='mono cmds'><span>/hypothesis</span> <span>/event-study</span> <span>/backtest</span> <span>/report</span></p><p class="ship">You leave with one hunch of your own, tested, and a written verdict.</p></div></div></div></section>
+<section class="week two" id="w3"><div class="w"><div class="g"><div class="l"><span class="mono">Week 3, 28 February to 6 March</span><h2>Try to break it</h2></div><div class="r"><p>A good result is where the work starts. This week you attack your own study, then open two new layers: one-minute bars and the option chain.</p><ul class="list"><li>Walk-forward tests on years the idea has never seen</li><li>Auditing a signal for survivorship and cost bias</li><li>Opening ranges, expiry days and the shape of the trading day</li><li>Implied volatility, put-call ratios and open interest</li></ul><p class='mono cmds'><span>/walk-forward</span> <span>/bias-audit</span> <span>/ieod-study</span> <span>/opening-range</span> <span>/expiry-day</span> <span>/options-study</span></p><p class="ship">You leave knowing which of your ideas survived.</p></div></div></div></section>
+<section class="week two" id="w4"><div class="w"><div class="g"><div class="l"><span class="mono">Week 4, 7 to 13 March</span><h2>Build the book</h2></div><div class="r"><p>One signal isn’t a portfolio. You size it, measure what could hurt it, and then extend the desk with something of your own.</p><ul class="list"><li>From a signal to a book with target weights</li><li>Volatility, beta, drawdown and sector exposure</li><li>Adding your own scanner, factor or dashboard page</li><li>Worked study: the risk inside a 30-stock momentum book</li></ul><p class='mono cmds'><span>/portfolio</span> <span>/risk-view</span> <span>/add-scanner</span> <span>/add-factor</span> <span>/add-dashboard</span></p><p class="ship">You leave with a portfolio you can explain line by line.</p></div></div></div></section>
+<section class="week two" id="w5"><div class="w"><div class="g"><div class="l"><span class="mono">Week 5, 14 to 20 March</span><h2>Finish one study</h2></div><div class="r"><p>Pick the question that matters most to you and take it from idea to written report. A classmate checks it against a fixed list, then you present it on Saturday, 20 March to people who’ll ask hard questions. There are no grades.</p><ul class="list"><li>One study, start to finish</li><li>A check by a classmate</li><li>Demo day: the question, the method, the numbers and the verdict</li><li>“Needs more data” is a perfectly good verdict</li></ul><p class="ship">You leave with one piece of research you’d stand behind.</p></div></div></div></section>
+<section class="week two" id="w6"><div class="w"><div class="g"><div class="l"><span class="mono">Final stretch, 21 to 30 March</span><h2>Answer the hard questions</h2></div><div class="r"><p>Demo day will turn something up. Rework the study, run it again, and get a written review from us.</p><ul class="list"><li>Fix what demo day found</li><li>Run it again and compare</li><li>A written review of your final report</li></ul><p class="ship">You leave with a final report, and a desk that runs without us.</p></div></div></div></section>
+<section class="two"><div class="w g"><h2>Thirty studies to start from.</h2><div class="r"><p>The playbook ships with the kit. Each study gives you a prompt, the data it needs, and the number that would make you reject the idea. None of them tells you the answer. You run it and find out.</p><ul class="list"><li><strong>Momentum and trend</strong>12-1 momentum, 52-week highs, golden crosses, sector rotation</li><li><strong>Events</strong>Gap-ups, delivery surges, index additions, dividends, bonuses and splits</li><li><strong>Futures and options</strong>Open interest build-up, put-call extremes, implied volatility, expiry week</li><li><strong>Intraday</strong>Opening ranges, expiry mornings, ranking stocks against the day’s average price</li><li><strong>Honesty</strong>Survivorship bias, costs, liquidity, and which lookback holds up</li></ul></div></div></section>
+<section class="two"><div class="w g"><h2>After 30 March.</h2><div class="r"><p>The desk keeps running and stays yours. For twelve months you also get live research clinics, monthly intraday updates, new factors and skills, and the community.</p><div class="cta"><a class="btn" href="https://forms.gle/Gj73Ys6A6PNFjpWw6" target="_blank" rel="noopener">Apply for Cohort 2</a></div></div></div></section>
 
-<body class='page '>
-  <div id="main-menu-mobile" class="main-menu-mobile">
-  
-  <ul>
-    
-    <li class="">
-      <a href="/">Quark</a>
-    </li>
-    
-    <li class="active">
-      <a href="/curriculum/">Curriculum</a>
-    </li>
-    
-    <li class="">
-      <a href="/pricing/">Pricing</a>
-    </li>
-    
-    <li class="">
-      <a href="/faq/">FAQ</a>
-    </li>
-    
-    <li class="">
-      <a href="/consulting/">Consulting</a>
-    </li>
-    
-    <li class="">
-      <a href="/about/">About</a>
-    </li>
-    
-    <li class="">
-      <a href="/contact/">Contact</a>
-    </li>
-    
-  </ul>
-</div>
-
-  <div id="wrapper" class="wrapper">
-    <div class='header'>
-  <div class="container">
-    <a class="wordmark" href="/" aria-label="SphereQuant home">SphereQuant</a>
-    <div id="main-menu" class="main-menu">
-  
-  <ul>
-    
-    <li class="">
-      <a href="/">Quark</a>
-    </li>
-    
-    <li class="active">
-      <a href="/curriculum/">Curriculum</a>
-    </li>
-    
-    <li class="">
-      <a href="/pricing/">Pricing</a>
-    </li>
-    
-    <li class="">
-      <a href="/faq/">FAQ</a>
-    </li>
-    
-    <li class="">
-      <a href="/consulting/">Consulting</a>
-    </li>
-    
-    <li class="">
-      <a href="/about/">About</a>
-    </li>
-    
-    <li class="">
-      <a href="/contact/">Contact</a>
-    </li>
-    
-  </ul>
-</div>
-
-    <button id="toggle-main-menu-mobile" class="hamburger hamburger--slider" type="button" aria-label="Mobile Menu">
-  <span class="hamburger-box">
-    <span class="hamburger-inner"></span>
-  </span>
-</button>
-  </div>
-</div>
-
-    <div class="professional-intro">
-  <h1 class="title">QUARK Curriculum</h1>
-  <div class="curriculum-content">
-
-  <p><strong>Cohort 2 runs from 14 February to 30 March 2027.</strong> Week 1 sets up your research desk. From week 2 you use it.</p>
-
-  <p>Each week has one recorded lesson (under 90 minutes), one live weekend session, office hours, and one thing you ship.</p>
-
-  <hr />
-
-  <h2 id="pre-work--before-14-february">Pre-work · Before 14 February</h2>
-
-  <p><strong>Get ready before day one.</strong></p>
-
-  <ul>
-    <li>Check your computer meets the requirements (see <a href="/faq/">FAQ</a>).</li>
-    <li>Install the tools: database, Python, Git, and the AI analyst (OpenCode).</li>
-    <li>Start downloading the intraday data packs from Google Drive. They’re released before the cohort starts.</li>
-    <li>Optional setup clinic before day one.</li>
-  </ul>
-
-  <hr />
-
-  <h2 id="week-1--1420-february--set-up-your-desk">Week 1 · 14–20 February — Set up your desk</h2>
-
-  <p><strong>Goal:</strong> a working research desk that updates itself.</p>
-
-  <ul>
-    <li>Create the database from the QUARK schema and load daily history.</li>
-    <li>Build the derived and factor layers.</li>
-    <li>Load the hemis_research intraday data.</li>
-    <li>Schedule the daily update scripts and read your first data-quality report.</li>
-    <li>Start the dashboard app.</li>
-    <li>Connect your AI analyst and tour the data with it.</li>
-  </ul>
-
-  <p><strong>Done when:</strong> the setup checklist passes, the daily update runs on its own, the starter dashboards load, and your analyst correctly answers five starter questions.</p>
-
-  <hr />
-
-  <h2 id="week-2--2127-february--test-your-hunches">Week 2 · 21–27 February — Test your hunches</h2>
-
-  <p><strong>Goal:</strong> turn something you believe about the market into a tested result.</p>
-
-  <ul>
-    <li>What each data layer is for, and which one to use when.</li>
-    <li>Turning trading ideas into hypotheses that can be proven wrong.</li>
-    <li>Event studies and conditional returns using factors.</li>
-    <li><strong>How research lies:</strong> look-ahead bias, survivorship bias, testing too many ideas, ignoring costs — and how <code class="language-plaintext highlighter-rouge">/bias-audit</code> catches them.</li>
-  </ul>
-
-  <p><strong>Ship:</strong> one idea from your own trading, tested properly, with a written verdict: keep, kill, or needs more data.</p>
-
-  <hr />
-
-  <h2 id="week-3--28-february--6-march--try-to-break-it">Week 3 · 28 February – 6 March — Try to break it</h2>
-
-  <p><strong>Goal:</strong> find out which of your ideas survive.</p>
-
-  <ul>
-    <li>Backtesting with realistic Indian costs: STT, exchange fees, slippage.</li>
-    <li>Walk-forward and out-of-sample testing.</li>
-  </ul>
-
-  <p><strong>Ship:</strong> one backtest with an out-of-sample report.</p>
-
-  <hr />
-
-  <h2 id="week-4--713-march--portfolios-and-intraday">Week 4 · 7–13 March — Portfolios and intraday</h2>
-
-  <p><strong>Goal:</strong> go from a single result to something you can size and monitor.</p>
-
-  <ul>
-    <li>Combining strategies, position sizing, drawdowns and risk.</li>
-    <li>Intraday studies: opening range, time-of-day patterns, expiry-day behaviour.</li>
-    <li>Turning a study into a live dashboard with <code class="language-plaintext highlighter-rouge">/add-dashboard</code>.</li>
-  </ul>
-
-  <p><strong>Ship:</strong> a portfolio with a risk view, or one intraday study, plus its dashboard.</p>
-
-  <hr />
-
-  <h2 id="week-5--1420-march--capstone-and-demo-day">Week 5 · 14–20 March — Capstone and demo day</h2>
-
-  <p><strong>Goal:</strong> one complete piece of research you’d stand behind.</p>
-
-  <ul>
-    <li>Finish an end-to-end study of your choice.</li>
-    <li>Peer review in small groups, using a fixed checklist.</li>
-    <li><strong>Demo day, Saturday 20 March:</strong> a 10-minute presentation from your own dashboards, reviewed live.</li>
-  </ul>
-
-  <p><strong>Ship:</strong> a research report your analyst can regenerate from scratch.</p>
-
-  <hr />
-
-  <h2 id="final-stretch--2130-march">Final stretch · 21–30 March</h2>
-
-  <p><strong>Answer the hard questions.</strong> Rework your study with what demo day turned up and run it again. You get a written review from us, then join the alumni community.</p>
-
-  <p><strong>Ship:</strong> your final report.</p>
-
-  <hr />
-
-  <h2 id="two-tracks-one-cohort">Two tracks, one cohort</h2>
-
-  <table>
-    <thead>
-      <tr>
-        <th> </th>
-        <th>Practitioner track</th>
-        <th>Builder track</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>For</strong></td>
-        <td>Traders without a coding background</td>
-        <td>Traders comfortable with code</td>
-      </tr>
-      <tr>
-        <td><strong>Setup</strong></td>
-        <td>Guided step by step, clinic on call</td>
-        <td>Independent, helps peers</td>
-      </tr>
-      <tr>
-        <td><strong>Focus</strong></td>
-        <td>Asking good questions, reading results critically</td>
-        <td>Extending the desk</td>
-      </tr>
-      <tr>
-        <td><strong>Code</strong></td>
-        <td>Read it; your analyst writes it</td>
-        <td>Write and review it</td>
-      </tr>
-      <tr>
-        <td><strong>Extra</strong></td>
-        <td>—</td>
-        <td>Add your own factor, dataset or dashboard chart</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <p>Same sessions and deliverables for both. The Builder track gets one optional extra exercise each week.</p>
-
-  <hr />
-
-  <h2 id="research-playbook">Research playbook</h2>
-
-  <p>Studies your analyst can run from day one, each with a reference result and the traps to watch for.</p>
-
-  <p><strong>Daily:</strong></p>
-
-  <ul>
-    <li>Momentum and relative strength across index stocks</li>
-    <li>Sector rotation</li>
-    <li>Volatility regimes and what works in each</li>
-    <li>Futures basis and roll behaviour</li>
-    <li>OI build-up and unwinding: does it lead or lag price?</li>
-    <li>Post-results drift and IV crush around results</li>
-  </ul>
-
-  <p><strong>Intraday:</strong></p>
-
-  <ul>
-    <li>Expiry-day behaviour of NIFTY and BANKNIFTY</li>
-    <li>Opening range breakouts by stock, sector and volatility</li>
-    <li>Gap fills: how often, how fast, and when</li>
-    <li>Time-of-day returns and volume patterns</li>
-  </ul>
-
-  <hr />
-
-  <h2 id="after-the-cohort">After the cohort</h2>
-
-  <ul>
-    <li>Your desk keeps running and stays yours.</li>
-    <li>Monthly live research clinics for 12 months.</li>
-    <li>New factors, skills and schema updates as we build them.</li>
-    <li>Community access for 12 months.</li>
-  </ul>
-
-  <div class="text-center my-5">
-  <a href="https://forms.gle/Gj73Ys6A6PNFjpWw6" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Apply for Cohort 2 →</a>
-</div>
-
-</div>
-
-</div>
-
-  </div>
-  <footer class="sub-footer">
-  <div class="container">
-    <div class="sub-footer-inner">
-      <span class="footer-brand">SphereQuant</span>
-      <p class="footer-legal">&copy; 2026 Hemisphere Research Capital. All rights reserved.</p>
-      <p class="footer-legal">SphereQuant and Hemisphere Research Capital are not registered with SEBI in any capacity, including as an investment adviser or research analyst. QUARK is an educational programme and a research tool. We don’t give investment advice or recommend securities.</p>
-    </div>
-  </div>
-</footer>
-
-  <script type="text/javascript" src="/assets/js/scripts.js"></script>
-  
-    
-    
-    <script async src="https://www.googletagmanager.com/gtag/js?id="></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag('js', new Date());
-      gtag('config', '');
-    </script>
-    
-
+</main>
+<footer><div class="w"><div class="g">
+ <div><p>SphereQuant<br>© 2026 Hemisphere Research Capital</p>
+ <p><a class="txt" style="font-size:inherit" href="/curriculum/">Curriculum</a><br><a class="txt" style="font-size:inherit" href="/pricing/">Pricing</a><br><a class="txt" style="font-size:inherit" href="/faq/">Questions</a><br><a class="txt" style="font-size:inherit" href="/consulting/">Consulting</a><br><a class="txt" style="font-size:inherit" href="/about/">About</a><br><a class="txt" style="font-size:inherit" href="/contact/">Contact</a></p></div>
+ <div><p>SphereQuant and Hemisphere Research Capital are not registered with SEBI in any capacity, including as an investment adviser or research analyst. QUARK is an educational programme and a research tool. We don’t give investment advice or recommend securities.</p></div>
+</div></div></footer>
+<script>
+const $=s=>document.querySelector(s),nv=$('#nav'),mb=$('#menu'),mo=o=>{nv.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
+mb.onclick=()=>mo(!nv.classList.contains('open'));
+nv.onclick=e=>e.target.closest('a')&&mo(false);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nv.classList.contains('open')){mo(false);mb.focus()}});
+$('#theme').onclick=()=>{const d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('quark-theme',n)}catch(e){}};
+</script>
 </body>
 </html>

@@ -1,285 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="utf-8">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap">
-  <title>FAQ</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" type="image/png" href="/images/favicon-32x32.svg">
-  <!-- Google Fonts CDN -->
-  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
-  <!-- Self host font -->
-  <!-- <link rel="preload" href="/assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin> -->
-  <link rel="preload" href="/assets/fonts/Bergoom-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="/assets/css/style.css" rel="stylesheet">
-  
-  <meta name="description" content="Frequently asked questions about QUARK, the Quant AI Research Kit." />
-  <meta property="og:title" content="FAQ"/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:url" content=""/>
-  
-  <meta property="og:description" content="Frequently asked questions about QUARK, the Quant AI Research Kit."/>
-  <meta name="twitter:card" content="summary"/>
-  <meta name="twitter:site" content=""/>
-  <meta name="twitter:creator" content=""/>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions | SphereQuant</title>
+<meta name="description" content="Answers about QUARK: coding, data, computers, dates and what happens after the cohort.">
+<script>try{if(localStorage.getItem('quark-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="canonical" href="https://spherequant.github.io/faq/">
+<meta property="og:title" content="Questions | SphereQuant">
+<meta property="og:description" content="Answers about QUARK: coding, data, computers, dates and what happens after the cohort.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="/assets/css/quark.css" rel="stylesheet">
 </head>
+<body>
+<header><div class="w">
+ <a class="logo" href="/"><svg class="mark" viewBox="1.6 1.6 28.8 28.8" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="M 16 3 A 5 13 0 0 0 16 29 A 13 13 0 0 1 16 3 Z" fill="currentColor" transform="rotate(135 16 16)"/></svg>SPHEREQUANT</a>
+ <nav id="nav" aria-label="Main"><a href="/#kit">The kit</a><a href="/curriculum/">Curriculum</a><a href="/pricing/">Price</a><a href="/faq/" aria-current="page">Questions</a><a href="/consulting/">Consulting</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+ <button id="theme" type="button" aria-label="Switch between dark and light"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v2M10 16.2v2M1.8 10h2M16.2 10h2M4.2 4.2l1.4 1.4M14.4 14.4l1.4 1.4M4.2 15.8l1.4-1.4M14.4 5.6l1.4-1.4" stroke-linecap="round"/></svg></button>
+ <a class="btn" href="https://forms.gle/Gj73Ys6A6PNFjpWw6" target="_blank" rel="noopener">Apply</a>
+ <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main>
+<section class="top"><div class="w g"><h1>Questions people ask before they apply.</h1><p class="lede">If yours isn’t here, <a class="txt" style="font-size:inherit" href="/contact/">ask us</a>.</p></div></section>
+<section class="two"><div class="w g"><h2>Is it for me?</h2><div class="r"><details><summary>Do I need to know how to code?</summary><p>No. Setup is guided and the analyst writes the code. You learn to ask a precise question and check the work.</p></details><details><summary>How much market experience do I need?</summary><p>You should already trade or invest with real money, and have lived through a drawdown. If you’re new to markets, trade first, then come back.</p></details><details><summary>Will this make me profitable?</summary><p>We can’t promise that, and you should be wary of anyone who does. It helps you find out which of your ideas hold up before you put money on them.</p></details><details><summary>Do you give stock tips or trading calls?</summary><p>No. We don’t recommend securities, give price targets or manage money, in class or in the WhatsApp group. When we use a named stock as an example, its prices are more than 30 days old.</p></details></div></div></section>
+<section class="two"><div class="w g"><h2>The analyst</h2><div class="r"><details><summary>What does the AI cost?</summary><p>Nothing by default. The analyst runs on OpenCode with DeepSeek 4.1 Flash, which is free to use there. If you already pay for Claude Code, the kit works with that too.</p></details><details><summary>Can it break my data?</summary><p>No. The analyst can only read the database. The update scripts run separately.</p></details><details><summary>Does my data or my strategy leave my machine?</summary><p>The database lives on your computer and no broker login is ever involved. Your questions, and the results the analyst reads, do go to whichever AI model you choose to run.</p></details></div></div></section>
+<section class="two"><div class="w g"><h2>The data and your computer</h2><div class="r"><details><summary>What data do I get?</summary><p>Daily history for stocks, futures, options and indices, back to 1995, plus about 200 GB of one-minute intraday history.</p></details><details><summary>How does it reach me?</summary><p>As a compressed download of up to 20 GB, shared with the cohort on Google Drive. The kit checks every file before it loads.</p></details><details><summary>How does it stay current?</summary><p>Scripts on your own machine fetch the exchange’s public files every evening. Intraday updates arrive monthly for twelve months.</p></details><details><summary>What computer do I need?</summary><p>Windows or Mac, 8 GB of memory and 300 GB of free disk space, which includes room for the intraday data. No graphics card.</p></details><details><summary>Can I add my own ideas to the kit?</summary><p>Yes. In week 4 you add a scanner, a factor or a dashboard page of your own.</p></details></div></div></section>
+<section class="two"><div class="w g"><h2>The cohort</h2><div class="r"><details><summary>When is it, and how much time does it take?</summary><p>It runs from 14 February to 30 March 2027, with setup before that. Plan for six to eight hours a week, including the weekend session. Demo day is Saturday, 20 March.</p></details><details><summary>What’s live and what’s recorded?</summary><p>All the teaching is recorded, so you can watch it when you like. The weekend session is a live discussion of the work you did that week.</p></details><details><summary>What happens after the cohort?</summary><p>The desk keeps running and stays yours. For twelve months you also get live research clinics, new factors and skills, and the community.</p></details><details><summary>I was in batch 1. What changes for me?</summary><p>Your access continues until your one-year period ends. Write to us about moving your own build onto QUARK.</p></details><details><summary>Who’s behind it?</summary><p>SphereQuant, the quantitative research and trading arm of Hemisphere Research Capital. There’s more on the <a class="txt" style="font-size:inherit" href="/about/">About page</a>.</p></details><div class="cta"><a class="btn" href="https://forms.gle/Gj73Ys6A6PNFjpWw6" target="_blank" rel="noopener">Apply for Cohort 2</a></div></div></div></section>
 
-<body class='page '>
-  <div id="main-menu-mobile" class="main-menu-mobile">
-  
-  <ul>
-    
-    <li class="">
-      <a href="/">Quark</a>
-    </li>
-    
-    <li class="">
-      <a href="/curriculum/">Curriculum</a>
-    </li>
-    
-    <li class="">
-      <a href="/pricing/">Pricing</a>
-    </li>
-    
-    <li class="active">
-      <a href="/faq/">FAQ</a>
-    </li>
-    
-    <li class="">
-      <a href="/consulting/">Consulting</a>
-    </li>
-    
-    <li class="">
-      <a href="/about/">About</a>
-    </li>
-    
-    <li class="">
-      <a href="/contact/">Contact</a>
-    </li>
-    
-  </ul>
-</div>
-
-  <div id="wrapper" class="wrapper">
-    <div class='header'>
-  <div class="container">
-    <a class="wordmark" href="/" aria-label="SphereQuant home">SphereQuant</a>
-    <div id="main-menu" class="main-menu">
-  
-  <ul>
-    
-    <li class="">
-      <a href="/">Quark</a>
-    </li>
-    
-    <li class="">
-      <a href="/curriculum/">Curriculum</a>
-    </li>
-    
-    <li class="">
-      <a href="/pricing/">Pricing</a>
-    </li>
-    
-    <li class="active">
-      <a href="/faq/">FAQ</a>
-    </li>
-    
-    <li class="">
-      <a href="/consulting/">Consulting</a>
-    </li>
-    
-    <li class="">
-      <a href="/about/">About</a>
-    </li>
-    
-    <li class="">
-      <a href="/contact/">Contact</a>
-    </li>
-    
-  </ul>
-</div>
-
-    <button id="toggle-main-menu-mobile" class="hamburger hamburger--slider" type="button" aria-label="Mobile Menu">
-  <span class="hamburger-box">
-    <span class="hamburger-inner"></span>
-  </span>
-</button>
-  </div>
-</div>
-
-    <div class="professional-intro">
-  <h1 class="title">FAQ</h1>
-  <div class="faq-page-container">
-  <div class="faq-content">
-
-    <h2>Before you apply</h2>
-
-    <details class="faq-item">
-      <summary>What is QUARK, in one line?</summary>
-      <div class="faq-answer">
-        <p>Your own market research database, 200 GB of intraday data and an AI analyst that knows it — set up in week one, so you can spend the rest of the cohort testing your own trading ideas.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>Do I need to know how to code?</summary>
-      <div class="faq-answer">
-        <p>No. On the Practitioner track, setup is guided step by step and your AI analyst writes the code. You learn to ask good questions and check its work.</p>
-        <p>If you can already code, the Builder track lets you extend the desk with your own factors, datasets and dashboards.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>What market experience do I need?</summary>
-      <div class="faq-answer">
-        <p>You should already trade or invest actively, understand the instruments you use, and have lived through drawdowns. QUARK is not for beginners in markets.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>Is this a trading course? Will it make me profitable?</summary>
-      <div class="faq-answer">
-        <p>No, and no guarantees. QUARK doesn't give you signals, tips or strategies to copy.</p>
-        <p>It gives you the data, tools and process to test your own ideas properly — so you stop trading the ones that don't hold up.</p>
-      </div>
-    </details>
-
-    <h2>The AI analyst</h2>
-
-    <details class="faq-item">
-      <summary>Which AI do I need, and what does it cost?</summary>
-      <div class="faq-answer">
-        <p>QUARK runs on OpenCode with DeepSeek 4.1 Flash, which is free to use there. You don't need any AI subscription.</p>
-        <p>If you prefer Claude Code, the same kit works there too.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>Does the AI pick trades for me?</summary>
-      <div class="faq-answer">
-        <p>No. The AI is your research analyst, not a signal generator. It writes queries, runs tests and builds dashboards — and the <code>/bias-audit</code> skill checks its results for common mistakes before you see them.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>Can the AI break my data?</summary>
-      <div class="faq-answer">
-        <p>No. The analyst gets read-only access to the database. The update scripts run separately, and no broker keys are ever involved.</p>
-      </div>
-    </details>
-
-    <h2>Data and setup</h2>
-
-    <details class="faq-item">
-      <summary>What data is included?</summary>
-      <div class="faq-answer">
-        <p>Two parts:</p>
-        <ul>
-          <li><strong>Daily research database</strong> for stocks, futures, options and indices, organised as raw → derived → factors and kept current by the update scripts.</li>
-          <li><strong>hemis_research intraday data</strong>, about 200 GB, for intraday studies.</li>
-        </ul>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>How do I get the data?</summary>
-      <div class="faq-answer">
-        <p>Through Google Drive, split into packs by instrument and year. Packs are released before day one so you can download before the cohort starts. We recommend <code>rclone</code>, which resumes interrupted downloads and verifies files.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>What computer do I need?</summary>
-      <div class="faq-answer">
-        <p>A reasonably modern laptop or desktop (Windows, Mac or Linux) with at least 300 GB of free SSD space, which includes room for the intraday data.</p>
-        <p>Short on space? Start with a smaller intraday set, such as index futures and options only, and add more later. The daily database itself is small.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>Can I use my own data?</summary>
-      <div class="faq-answer">
-        <p>Yes. The QUARK schema has a place for new sources, and the Builder track covers adding them.</p>
-      </div>
-    </details>
-
-    <h2>The cohort</h2>
-
-    <details class="faq-item">
-      <summary>When is it, and how much time does it take?</summary>
-      <div class="faq-answer">
-        <p>Cohort 2 runs from 14 February to 30 March 2027, with pre-work before that. Expect about 6–8 hours a week, including a live session each weekend. Demo day is Saturday 20 March.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>Are sessions recorded?</summary>
-      <div class="faq-answer">
-        <p>Yes. Every lesson and live session is recorded.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>Will you fix my code?</summary>
-      <div class="faq-answer">
-        <p>We support everything we ship: the schema, scripts, dashboards and skills. If something you add yourself breaks, we review it with you and show you how to get your analyst to fix it.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>What happens after the cohort?</summary>
-      <div class="faq-answer">
-        <p>Your desk keeps running and stays yours. For 12 months you also get monthly live research clinics, new factors and skills, and community access.</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>I was in batch 1. What changes for me?</summary>
-      <div class="faq-answer">
-        <p>Your access continues until your one-year period ends. Get in touch about moving your own build onto the QUARK schema.</p>
-      </div>
-    </details>
-
-    <div class="faq-contact">
-      Still have questions? <a href="mailto:sphere.futures25@gmail.com">sphere.futures25@gmail.com</a>
-    </div>
-
-  </div>
-</div>
-
-</div>
-
-  </div>
-  <footer class="sub-footer">
-  <div class="container">
-    <div class="sub-footer-inner">
-      <span class="footer-brand">SphereQuant</span>
-      <p class="footer-legal">&copy; 2026 Hemisphere Research Capital. All rights reserved.</p>
-      <p class="footer-legal">SphereQuant and Hemisphere Research Capital are not registered with SEBI in any capacity, including as an investment adviser or research analyst. QUARK is an educational programme and a research tool. We don’t give investment advice or recommend securities.</p>
-    </div>
-  </div>
-</footer>
-
-  <script type="text/javascript" src="/assets/js/scripts.js"></script>
-  
-    
-    
-    <script async src="https://www.googletagmanager.com/gtag/js?id="></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag('js', new Date());
-      gtag('config', '');
-    </script>
-    
-
+</main>
+<footer><div class="w"><div class="g">
+ <div><p>SphereQuant<br>© 2026 Hemisphere Research Capital</p>
+ <p><a class="txt" style="font-size:inherit" href="/curriculum/">Curriculum</a><br><a class="txt" style="font-size:inherit" href="/pricing/">Pricing</a><br><a class="txt" style="font-size:inherit" href="/faq/">Questions</a><br><a class="txt" style="font-size:inherit" href="/consulting/">Consulting</a><br><a class="txt" style="font-size:inherit" href="/about/">About</a><br><a class="txt" style="font-size:inherit" href="/contact/">Contact</a></p></div>
+ <div><p>SphereQuant and Hemisphere Research Capital are not registered with SEBI in any capacity, including as an investment adviser or research analyst. QUARK is an educational programme and a research tool. We don’t give investment advice or recommend securities.</p></div>
+</div></div></footer>
+<script>
+const $=s=>document.querySelector(s),nv=$('#nav'),mb=$('#menu'),mo=o=>{nv.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
+mb.onclick=()=>mo(!nv.classList.contains('open'));
+nv.onclick=e=>e.target.closest('a')&&mo(false);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nv.classList.contains('open')){mo(false);mb.focus()}});
+$('#theme').onclick=()=>{const d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('quark-theme',n)}catch(e){}};
+</script>
 </body>
 </html>
