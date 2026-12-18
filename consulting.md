@@ -58,7 +58,7 @@ We automate the drudgery.
 We build your truth machine.
 - Custom backtesting engines matching your execution style
 - Automated tear sheets and performance reporting
-- Daily signal generation scripts
+- Scripts that run your own rules every day
 
 ---
 
