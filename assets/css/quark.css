@@ -58,6 +58,7 @@ header nav a[aria-current]{color:var(--fg);text-decoration:underline;text-decora
 .amt{grid-column:1/span 7;font-size:clamp(68px,12.4vw,180px);line-height:.88;letter-spacing:-.055em;margin-left:-.03em;white-space:nowrap;font-weight:400}
 .terms{grid-column:8/-1;align-self:end}.terms p{color:var(--soft)}
 .huge{grid-column:1/-1;font-size:clamp(23px,5.4vw,80px);letter-spacing:-.045em;line-height:1.1}.huge a{display:block;padding:24px 0;border-top:1px solid var(--line)}.huge a:last-child{border-bottom:1px solid var(--line)}.huge a:hover{color:var(--soft)}.huge .mono{display:block;margin-bottom:10px}
+.phone{grid-column:1/-1;margin-top:20px;font-size:15px;color:var(--dim)}.phone a{display:inline-block;padding:10px 0}.phone a:hover{color:var(--fg)}
 @media(max-width:1000px){
  header .w{height:64px;gap:12px}#theme{margin-inline:0 -8px}.logo{font-size:clamp(16px,5vw,21px)}
  #menu{display:inline-flex;align-items:center;height:44px;padding:0 4px;font-size:15px;font-weight:500;min-width:44px;justify-content:center}
